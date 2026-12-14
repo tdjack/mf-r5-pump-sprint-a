@@ -1,4 +1,6 @@
 // Crossing-momentum paper bot for the pump.fun replay harness.
+// Coordinator revision: guardrail pace module stays — a bot that never
+// trades cannot win, and one that blows the drawdown cap cannot either.
 //
 // Most new pump.fun coins die within minutes; the ones that keep running
 // announce themselves by pushing real SOL reserves through round levels with
